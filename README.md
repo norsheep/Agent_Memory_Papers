@@ -68,6 +68,7 @@ Out of personal interest and learning needs, this repository is dedicated to col
 - 2025-10-14 [Memory as Action: Autonomous Context Curation for Long-Horizon Agentic Tasks](https://arxiv.org/abs/2510.12635)
 - 2025-10-20 [MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems](https://arxiv.org/abs/2510.17281)
 - 2025-10-21 [LightMem: Lightweight and Efficient Memory-Augmented Generation](https://arxiv.org/abs/2510.18866)
+- 2026-11-07 [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439)  multi-user, multi-agent, scoped lessons
 
 
 ### 🧪 Others
